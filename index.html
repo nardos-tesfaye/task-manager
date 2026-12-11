@@ -24,22 +24,37 @@
     <main>
       <section id="dashboard">
         <h2>Dashboard Overview</h2>
-        <article>
-          <h3>Total Tasks</h3>
-          <p><strong>15</strong></p>
-        </article>
-        <article>
-          <h3>Completed Tasks</h3>
-          <p><strong>7</strong></p>
-        </article>
-        <article>
-          <h3>Pending Tasks</h3>
-          <p><strong>5</strong></p>
-        </article>
-        <article>
-          <h3>Overdue Tasks</h3>
-          <p><strong>3</strong></p>
-        </article>
+        <table border="1" cellpadding="6">
+          <thead>
+            <tr>
+              <th scope="col">Overview</th>
+              <th scope="col">Count</th>
+              <th scope="col">Summary</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Total Tasks</td>
+              <td><strong>15</strong></td>
+              <td>All tracked items</td>
+            </tr>
+            <tr>
+              <td>Completed Tasks</td>
+              <td><strong>7</strong></td>
+              <td>Finished items</td>
+            </tr>
+            <tr>
+              <td>Pending Tasks</td>
+              <td><strong>5</strong></td>
+              <td>Awaiting action</td>
+            </tr>
+            <tr>
+              <td>Overdue Tasks</td>
+              <td><strong>3</strong></td>
+              <td>Past due date</td>
+            </tr>
+          </tbody>
+        </table>
       </section>
       <section id="task-creation">
         <h2>Create New Task</h2>
@@ -56,9 +71,10 @@
             >Task Category:
             <select name="category">
               <option value="Work">Work</option>
-              <option value="Study">Education</option>
+              <option value="Education">Education</option>
               <option value="Personal">Personal</option>
               <option value="Health">Health</option>
+              <option value="Other">Other</option>
             </select>
           </label>
           <fieldset>
@@ -90,7 +106,7 @@
           </label>
           <label
             >Task Reminder:
-            <input type="datetime-local" name="reminder" />
+            <input type="checkbox" name="reminder" />
           </label>
           <button type="submit">Submit Task</button>
         </form>
@@ -131,27 +147,59 @@
       </section>
       <section id="task-list">
         <h2>Task List</h2>
-        <article>
-          <h3>Html Practice</h3>
-          <p>Priority: Medium</p>
-          <label> <input type="checkbox" /> Completed </label>
-          <button type="button">Edit</button>
-          <button type="button">Delete</button>
-        </article>
-        <article>
-          <h3>Complete Task 1</h3>
-          <p>Priority: High</p>
-          <label> <input type="checkbox" /> Completed </label>
-          <button type="button">Edit</button>
-          <button type="button">Delete</button>
-        </article>
-        <article>
-          <h3>Project Submission</h3>
-          <p>Priority: High | Due Date: Dec 11</p>
-          <label> <input type="checkbox" /> Completed </label>
-          <button type="button">Edit</button>
-          <button type="button">Delete</button>
-        </article>
+        <table border="1" cellpadding="6">
+          <thead>
+            <tr>
+              <th scope="col">Task</th>
+              <th scope="col">Category</th>
+              <th scope="col">Priority</th>
+              <th scope="col">Due Date</th>
+              <th scope="col">Status</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Html Practice</td>
+              <td>Education</td>
+              <td>Medium</td>
+              <td>—</td>
+              <td>
+                <label><input type="checkbox" /> Completed</label>
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>Complete Task 1</td>
+              <td>Work</td>
+              <td>High</td>
+              <td>—</td>
+              <td>
+                <label><input type="checkbox" /> Completed</label>
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>Project Submission</td>
+              <td>Education</td>
+              <td>High</td>
+              <td>Dec 11, 2026</td>
+              <td>
+                <label><input type="checkbox" /> Completed</label>
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
       </section>
       <section id="task-categories">
         <h2>Task Categories</h2>
@@ -162,9 +210,11 @@
         </article>
         <article>
           <h3>Education</h3>
-          <p>Assignments</p>
-          <p>Studying</p>
-          <p>Academic activities</p>
+          <ul>
+            <li>Assignments</li>
+            <li>Studying</li>
+            <li>Academic activities</li>
+          </ul>
         </article>
         <article>
           <h3>Work</h3>
