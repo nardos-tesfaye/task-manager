@@ -81,6 +81,22 @@
             <input type="date" name="dueDate" />
           </label>
           <button type="submit">Add Task</button>
+          <label
+            >Status:
+            <select name="status">
+              <option value="Pending">Pending</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Completed">Completed</option>
+            </select>
+          </label>
+          <label
+            >Task Reminder:
+            <input type="datetime-local" name="reminder" />
+          </label>
+          <label
+            >Submit Task
+            <button type="submit">Submit Task</button>
+          </label>
         </form>
       </section>
       <section id="task-list">
