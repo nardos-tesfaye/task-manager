@@ -56,7 +56,7 @@
             >Task Category:
             <select name="category">
               <option value="Work">Work</option>
-              <option value="Study">Study</option>
+              <option value="Study">Education</option>
               <option value="Personal">Personal</option>
               <option value="Health">Health</option>
             </select>
@@ -80,7 +80,6 @@
             >Due Date:
             <input type="date" name="dueDate" />
           </label>
-          <button type="submit">Add Task</button>
           <label
             >Status:
             <select name="status">
@@ -93,10 +92,7 @@
             >Task Reminder:
             <input type="datetime-local" name="reminder" />
           </label>
-          <label
-            >Submit Task
-            <button type="submit">Submit Task</button>
-          </label>
+          <button type="submit">Submit Task</button>
         </form>
       </section>
       <section id="task-list">
@@ -115,6 +111,35 @@
           <h3>Project Submission</h3>
           <p>Priority: High | Due Date: Dec 11</p>
           <label> <input type="checkbox" /> Completed </label>
+        </article>
+      </section>
+      <section id="task-categories">
+        <h2>Task Categories</h2>
+        <article>
+          <h3>Personal</h3>
+          <p>Daily activities</p>
+          <p>Personal responsibilities</p>
+        </article>
+        <article>
+          <h3>Education</h3>
+          <p>Assignments</p>
+          <p>Studying</p>
+          <p>Academic activities</p>
+        </article>
+        <article>
+          <h3>Work</h3>
+          <p>Professional tasks</p>
+          <p>Work-related responsibilities</p>
+        </article>
+        <article>
+          <h3>Health</h3>
+          <p>Exercise</p>
+          <p>Fitness</p>
+          <p>Health-related activities</p>
+        </article>
+        <article>
+          <h3>Other</h3>
+          <p>Different tasks</p>
         </article>
       </section>
     </main>
