@@ -95,6 +95,39 @@
           <button type="submit">Submit Task</button>
         </form>
       </section>
+      <section id="task-search">
+        <h2>Task Search and Filtering</h2>
+        <form>
+          <label
+            >Search:
+            <input
+              type="text"
+              name="search"
+              placerholder="Search tasks by name..."
+            />
+          </label>
+          <label
+            >Category:
+            <select name="category">
+              <option value="All Categories">All Categories</option>
+              <option value="Work">Work</option>
+              <option value="Study">Education</option>
+              <option value="Personal">Personal</option>
+              <option value="Health">Health</option>
+            </select>
+          </label>
+          <label
+            >Status:
+            <select name="status">
+              <option value="All Statuses">All Statuses</option>
+              <option value="Pending">Pending</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Completed">Completed</option>
+            </select>
+          </label>
+          <button type="submit">Filter Tasks</button>
+        </form>
+      </section>
       <section id="task-list">
         <h2>Task List</h2>
         <article>
