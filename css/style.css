@@ -13,7 +13,7 @@
   --color-bg: #ceb0b8;
   --color-surface: #9c7c87;
   --color-text: #21040e;
-  --color-text-muted: #826973;
+  --color-text-muted: #372f32;
   --color-primary: #18040b;
   --color-primary-hover: #f24982;
   --color-border: #e3d8dc;
@@ -110,12 +110,36 @@ nav a:hover {
   color: #ffffff;
 }
 
+.user-profile {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.user-profile strong {
+  color: var(--color-text);
+}
+
 /*Responsive refinement (tablet and desktop)*/
 @media (min-width: 768px) {
   header {
     flex-direction: row;
+    align-items: center;
     justify-content: space-between;
+    gap: var(--space-lg);
     padding: var(--space-md) var(--space-lg);
     text-align: left;
+  }
+
+  header h1 {
+    text-align: left;
+  }
+
+  header nav {
+    margin-left: auto;
+  }
+
+  .user-profile {
+    text-align: right;
   }
 }
