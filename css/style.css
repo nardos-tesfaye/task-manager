@@ -11,10 +11,10 @@
 :root {
   /*Colors*/
   --color-bg: #ceb0b8;
-  --color-surface: #c2bcbe;
+  --color-surface: #9c7c87;
   --color-text: #21040e;
   --color-text-muted: #826973;
-  --color-primary: #e61e64;
+  --color-primary: #18040b;
   --color-primary-hover: #f24982;
   --color-border: #e3d8dc;
 
@@ -69,4 +69,53 @@ select,
 textarea {
   font: inherit;
   color: inherit;
+}
+
+/*Header and Navigation*/
+header {
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+header h1 {
+  font-size: 1.35rem;
+  color: var(--color-primary);
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+/*Responsive refinement (tablet and desktop)*/
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: var(--space-md) var(--space-lg);
+    text-align: left;
+  }
 }
