@@ -336,6 +336,47 @@ nav a:hover {
   color: var(--color-text-muted);
 }
 
+/* Categories */
+#categories ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+#categories li {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  font-weight: 600;
+}
+
+/* Five distinct category accents (adjust selectors to match your HTML classes or order) */
+#categories li:nth-child(1) {
+  border-left-color: #2563eb;
+}
+
+#categories li:nth-child(2) {
+  border-left-color: #16a34a;
+}
+
+#categories li:nth-child(3) {
+  border-left-color: #d97706;
+}
+
+#categories li:nth-child(4) {
+  border-left-color: #7c3aed;
+}
+
+#categories li:nth-child(5) {
+  border-left-color: #dc2626;
+}
+
 /*Responsive refinement (tablet and desktop)*/
 @media (min-width: 768px) {
   header {
@@ -376,6 +417,10 @@ nav a:hover {
   #task-list tbody {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  #categories ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (min-width: 1024px) {
@@ -384,6 +429,10 @@ nav a:hover {
   }
 
   #task-list tbody {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  #categories ul {
     grid-template-columns: repeat(3, 1fr);
   }
 }
