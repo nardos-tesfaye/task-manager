@@ -167,6 +167,59 @@ nav a:hover {
   color: var(--color-primary);
 }
 
+/*My Tasks*/
+#my-tasks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/*Task creation form*/
+#task-creation {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+#task-creation form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+#task-creation form p {
+  margin: 0;
+}
+
+#task-creation label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+#task-creation input,
+#task-creation textarea,
+#task-creation select {
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font: inherit;
+}
+
+#task-creation button[type="submit"] {
+  background-color: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
 /*Responsive refinement (tablet and desktop)*/
 @media (min-width: 768px) {
   header {
@@ -192,6 +245,16 @@ nav a:hover {
 
   #dashboard tbody {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  #task-creation form {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #task-creation form p:first-child,
+  #task-creation form p:nth-child(2),
+  #task-creation form p:last-child {
+    grid-column: 1 / -1;
   }
 }
 
