@@ -28,6 +28,54 @@
   --radius-md: 1rem;
 }
 
+/* Prevent images/media from overflowing layout containers */
+img,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Smooth transitions on interactive controls and cards */
+a,
+button,
+input,
+select,
+textarea,
+#task-list tbody tr,
+#categories li {
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Hover and keyboard focus states */
+a:hover,
+a:focus-visible {
+  text-decoration: underline;
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+button:hover,
+button:focus-visible {
+  filter: brightness(0.95);
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+  border-color: var(--color-primary);
+}
+
 /*Base typography and element defaults*/
 body {
   font-family:
@@ -518,5 +566,27 @@ footer a:hover {
 
   #categories ul {
     grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  #dashboard .stats-grid,
+  #dashboard ul {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  #my-tasks {
+    display: grid;
+    grid-template-columns: minmax(320px, 1fr) 2fr;
+    gap: var(--space-lg);
+    align-items: start;
+  }
+
+  #task-search {
+    grid-column: 2;
+  }
+
+  #task-list {
+    grid-column: 2;
   }
 }
